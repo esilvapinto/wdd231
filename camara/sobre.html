@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça Sombrio, no extremo sul de Santa Catarina: dados da cidade e oito pontos de interesse para visitantes e empresas."
+    />
+    <meta name="author" content="Elias Silva Pinto" />
+    <meta property="og:title" content="Sobre Sombrio | Câmara de Comércio de Sombrio" />
+    <meta property="og:description" content="Dados da cidade e oito pontos de interesse de Sombrio, no extremo sul de Santa Catarina." />
+    <meta property="og:image" content="https://esilvapinto.github.io/wdd231/camara/imagens/lagoa-de-sombrio.webp" />
+    <meta property="og:url" content="https://esilvapinto.github.io/wdd231/camara/sobre.html" />
+    <title>Sobre Sombrio | Câmara de Comércio de Sombrio</title>
+
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="estilos/telas-pequenas.css" />
+    <link rel="stylesheet" href="estilos/telas-grandes.css" />
+    <link rel="stylesheet" href="estilos/sobre.css" />
+
+    <script src="scripts/comum.js" defer></script>
+    <script type="module" src="scripts/sobre.js"></script>
+  </head>
+
+  <body>
+    <header class="cabecalho">
+      <div class="marca">
+        <img
+          src="imagens/logo-camara.webp"
+          alt="Logo da Câmara"
+          width="60"
+          height="60"
+        />
+        <p class="nome-camara">
+          Câmara de Comércio
+          <span>de Sombrio</span>
+        </p>
+      </div>
+
+      <button
+        class="botao-menu"
+        id="botao-menu"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="menu"
+      ></button>
+
+      <nav aria-label="Navegação principal">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="diretorio.html">Diretório</a></li>
+          <li><a href="associacao.html">Associe-se</a></li>
+          <li>
+            <a href="sobre.html" class="ativo" aria-current="page">Sobre</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="pagina-sobre">
+      <h1>Conheça Sombrio</h1>
+      <p class="intro">
+        Às margens da BR-101, no extremo sul de Santa Catarina, Sombrio une
+        comércio forte, natureza e fácil acesso ao litoral. A cidade fica a
+        cerca de 240 km de Florianópolis, 230 km de Porto Alegre e 8 km das
+        praias de Balneário Gaivota.
+      </p>
+
+      <ul class="dados-cidade" aria-label="Dados de Sombrio (IBGE)">
+        <li><strong>29.991</strong> habitantes (Censo 2022)</li>
+        <li><strong>143 km²</strong> de área territorial</li>
+        <li><strong>209</strong> hab./km² de densidade</li>
+        <li><strong>BR-101</strong> corredor do Mercosul</li>
+      </ul>
+
+      <div class="mensagem-acesso" id="mensagem-acesso" role="status">
+        <p id="texto-mensagem"></p>
+        <button
+          type="button"
+          id="fechar-mensagem"
+          aria-label="Fechar mensagem"
+        >
+          ✕
+        </button>
+      </div>
+
+      <section aria-label="Pontos de interesse de Sombrio">
+        <div class="galeria" id="galeria"></div>
+      </section>
+
+      <dialog id="modal-local">
+        <h2 id="modal-titulo">Local</h2>
+        <address id="modal-endereco"></address>
+        <div class="acoes-modal">
+          <a id="modal-mapa" href="https://www.google.com/maps" target="_blank" rel="noopener"
+            >Ver no mapa</a
+          >
+          <button type="button" id="fechar-modal">Fechar</button>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <div>
+          <p><strong>Câmara de Comércio de Sombrio</strong></p>
+          <p>Sombrio - Santa Catarina</p>
+          <p>Brasil</p>
+        </div>
+
+        <div>
+          <p>Entre em contato</p>
+          <p><a href="mailto:contato@camarasombrio.org">E-mail</a></p>
+        </div>
+
+        <div>
+          <p>© <span id="ano-atual"></span> Câmara de Comércio de Sombrio</p>
+          <p>Última modificação: <span id="ultima-modificacao"></span></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

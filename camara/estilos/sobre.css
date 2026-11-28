@@ -1,0 +1,263 @@
+/* ===== Página Sobre – telas pequenas (320px a 640px) ===== */
+
+.pagina-sobre .intro {
+  margin-bottom: 1rem;
+}
+
+.dados-cidade {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.dados-cidade li {
+  background-color: #ffffff;
+  border: 1px solid var(--borda);
+  border-left: 5px solid var(--destaque);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+}
+
+.dados-cidade strong {
+  display: block;
+  color: var(--primaria);
+  font-size: 1.25rem;
+}
+
+/* Mensagem de acesso (localStorage) */
+.mensagem-acesso {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  background-color: #e3efec;
+  border: 1px solid var(--primaria);
+  border-radius: 8px;
+}
+
+.mensagem-acesso p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.mensagem-acesso button {
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primaria);
+  color: #ffffff;
+  font: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Galeria com áreas de grade nomeadas */
+.galeria {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-areas:
+    "c1"
+    "c2"
+    "c3"
+    "c4"
+    "c5"
+    "c6"
+    "c7"
+    "c8";
+}
+
+.cartao-1 { grid-area: c1; }
+.cartao-2 { grid-area: c2; }
+.cartao-3 { grid-area: c3; }
+.cartao-4 { grid-area: c4; }
+.cartao-5 { grid-area: c5; }
+.cartao-6 { grid-area: c6; }
+.cartao-7 { grid-area: c7; }
+.cartao-8 { grid-area: c8; }
+
+/* Cartão: áreas internas nomeadas (empilhado no celular) */
+.cartao {
+  display: grid;
+  grid-template-areas:
+    "titulo"
+    "foto"
+    "endereco"
+    "descricao"
+    "botao";
+  gap: 0.6rem;
+  align-content: start;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.cartao h2 {
+  grid-area: titulo;
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--primaria);
+}
+
+.cartao figure {
+  grid-area: foto;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.cartao img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.cartao address {
+  grid-area: endereco;
+  font-style: normal;
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+.cartao p {
+  grid-area: descricao;
+  margin: 0;
+}
+
+.cartao button {
+  grid-area: botao;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primaria);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cartao button:hover,
+.mensagem-acesso button:hover,
+dialog button:hover {
+  background-color: var(--primaria-escura);
+}
+
+/* Janela "Saiba mais" */
+dialog {
+  max-width: 450px;
+  width: calc(100% - 2rem);
+  padding: 1.5rem;
+  border: 2px solid var(--primaria);
+  border-radius: 10px;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+dialog h2 {
+  margin-top: 0;
+  color: var(--primaria);
+}
+
+dialog address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+.acoes-modal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.acoes-modal a {
+  display: inline-block;
+  padding: 0.6rem 0;
+  font-weight: 700;
+}
+
+dialog button {
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primaria);
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ===== Telas médias (641px a 1024px) ===== */
+@media (min-width: 641px) {
+  .dados-cidade {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "c1 c2"
+      "c3 c4"
+      "c5 c6"
+      "c7 c8";
+  }
+
+  /* Efeito ao passar o mouse (somente telas maiores) */
+  .cartao img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .cartao figure:hover img {
+    transform: scale(1.08);
+    filter: saturate(1.4) brightness(1.05);
+  }
+}
+
+/* ===== Telas grandes (1025px e acima) ===== */
+@media (min-width: 1025px) {
+  /* Destaque para a Lagoa: cartão horizontal ocupando duas colunas */
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      "c1 c1 c2"
+      "c3 c4 c5"
+      "c6 c7 c8";
+  }
+
+  .cartao-1 {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "foto titulo"
+      "foto endereco"
+      "foto descricao"
+      "foto botao";
+    column-gap: 1.25rem;
+  }
+
+  .cartao-1 figure {
+    align-self: start;
+  }
+
+  .cartao-1 h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cartao img {
+    transition: none;
+  }
+}
