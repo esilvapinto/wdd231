@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planejamento do site ESP Consulting: finalidade, público, cenários, cores, tipografia e wireframes responsivos.">
+  <meta name="author" content="Elias Silva Pinto">
+  <title>Planejamento do Site | ESP Consulting | WDD 231</title>
+  <link rel="stylesheet" href="estilos/site-plan.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#nome" aria-label="ESP Consulting — nome do site"><span class="monogram" aria-hidden="true">ESP</span><span>ESP Consulting</span></a>
+    <p class="eyebrow">Planejamento do projeto • WDD 231</p>
+    <h1>Supply Chain inteligente. Decisões melhores.</h1>
+    <p>Supply Chain e Inteligência Artificial aplicados aos desafios das empresas.</p>
+  </header>
+  <nav aria-label="Seções do planejamento"><a href="#nome">Nome</a><a href="#finalidade">Finalidade</a><a href="#cenarios">Cenários</a><a href="#cores">Cores</a><a href="#tipografia">Tipografia</a><a href="#wireframes">Wireframes</a></nav>
+  <main>
+    <section id="nome">
+      <p class="section-number">01 • Identidade</p>
+      <h2>Nome do site</h2>
+      <p><strong>ESP Consulting</strong> é o nome escolhido para a consultoria empresarial de Elias Silva Pinto. As iniciais conectam a marca ao consultor, enquanto “Consulting” expressa a atividade e permite apresentar os serviços a públicos de diferentes mercados.</p>
+      <p>O logotipo inicial combina um monograma ESP com o nome completo, transmitindo organização e clareza. O conteúdo do site será em português.</p>
+      <p>Domínio sugerido: <strong>espconsulting.com.br</strong>. A disponibilidade não foi verificada e a compra não faz parte desta atividade.</p>
+    </section>
+    <section id="finalidade">
+      <p class="section-number">02 • Direção</p>
+      <h2>Finalidade do site</h2>
+      <p>Apresentar os serviços da ESP Consulting e facilitar o contato de proprietários e gestores de pequenas empresas que precisam integrar sua cadeia de suprimentos e aplicar inteligência artificial para melhorar processos e decisões.</p>
+      <p>O visitante encontrará explicações dos serviços, exemplos ilustrativos de problemas atendidos e as etapas de trabalho: diagnóstico, plano de ação e acompanhamento. Um formulário permitirá solicitar uma conversa inicial.</p>
+      <h3>Público-alvo</h3>
+      <p>Empreendedores e gestores de pequenas e médias empresas que precisam integrar compras, fornecedores, estoques, demanda e distribuição ou identificar aplicações práticas de IA nas operações.</p>
+      <h3>Estrutura proposta</h3>
+      <ul>
+        <li><strong>Início:</strong> proposta de valor, apresentação do consultor, resumo dos serviços e convite para contato.</li>
+        <li><strong>Serviços:</strong> Supply Chain, Inteligência Artificial aplicada e gestão empresarial como área de apoio, com exemplos e etapas de atendimento.</li>
+        <li><strong>Contato:</strong> formulário com nome, e-mail, área de interesse e mensagem; confirmação após o preenchimento.</li>
+      </ul>
+      <p>O projeto acadêmico será um site estático. O formulário demonstrará validação e confirmação; o recebimento real de mensagens dependerá de uma integração futura.</p>
+      <h3>Conteúdo dos serviços</h3><ul><li><strong>Supply Chain:</strong> integração entre demanda, compras, fornecedores, estoques e distribuição; mapeamento de processos e indicadores.</li><li><strong>Inteligência Artificial:</strong> identificação de tarefas repetitivas, organização de dados e apoio à análise e à tomada de decisão, com revisão humana.</li><li><strong>Gestão empresarial:</strong> definição de prioridades, planos de ação e acompanhamento de resultados como suporte às duas áreas principais.</li></ul><h3>Interatividade planejada</h3>
+      <p>JavaScript terá funções distintas para o menu móvel, a exibição dos serviços, a filtragem por área e a confirmação do formulário. Os serviços serão representados por objetos em um array, usando métodos como filter e map. Eventos de clique, mudança e envio modificarão o DOM; condicionais tratarão filtros e validação. Todas as strings construídas para saída usarão template literals. O localStorage guardará a área de interesse selecionada e um contador de solicitações demonstrativas, sem armazenar dados pessoais.</p>
+    </section>
+    <section id="cenarios">
+      <p class="section-number">03 • Necessidades do visitante</p>
+      <h2>Cenários</h2>
+      <ol>
+        <li>Minha empresa está crescendo, mas os processos estão desorganizados. Como a ESP Consulting pode ajudar a definir prioridades?</li>
+        <li>Como integrar compras, fornecedores, estoques e distribuição para reduzir rupturas e melhorar o atendimento aos clientes?</li>
+        <li>Quero usar inteligência artificial na minha empresa. Por onde começar e quais tarefas podem ser melhoradas?</li>
+        <li>Como funciona o diagnóstico inicial e como posso solicitar uma conversa com o consultor?</li>
+      </ol>
+    </section>
+    <section id="cores">
+      <p class="section-number">04 • Linguagem visual</p>
+      <h2>Esquema de cores</h2>
+      <p>A paleta transmite profissionalismo e mantém contraste entre textos, superfícies e ações. Estas cores já são usadas neste planejamento.</p>
+      <div class="table-wrap"><table>
+        <caption>Paleta e aplicação no site</caption>
+        <thead><tr><th scope="col">Cor</th><th scope="col">Código</th><th scope="col">Aplicação</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="swatch navy" aria-hidden="true"></span>Azul-marinho</th><td>#17324D</td><td>Cabeçalho, rodapé e títulos.</td></tr>
+          <tr><th scope="row"><span class="swatch teal" aria-hidden="true"></span>Verde-petróleo</th><td>#14665F</td><td>Links, botões e destaques, com texto branco nos botões.</td></tr>
+          <tr><th scope="row"><span class="swatch light" aria-hidden="true"></span>Cinza claro</th><td>#F3F6F8</td><td>Fundo geral da página.</td></tr>
+          <tr><th scope="row"><span class="swatch white" aria-hidden="true"></span>Branco</th><td>#FFFFFF</td><td>Cartões e texto sobre fundos escuros.</td></tr>
+          <tr><th scope="row"><span class="swatch ink" aria-hidden="true"></span>Grafite</th><td>#243746</td><td>Parágrafos, listas e conteúdo principal.</td></tr>
+        </tbody>
+      </table></div>
+      <a class="button" href="#wireframes">Exemplo de botão: ver wireframes</a>
+    </section>
+    <section id="tipografia">
+      <p class="section-number">05 • Leitura</p>
+      <h2>Tipografia</h2>
+      <p><strong>Arial</strong> será a única família principal, aplicada em títulos, parágrafos, navegação e formulários. As alternativas serão Helvetica e sans-serif, caso Arial não esteja disponível.</p>
+      <p>Títulos usarão peso 700; textos, peso 400; e botões, peso 700. O corpo terá tamanho base de 18 pixels e entrelinha de 1,6 para facilitar a leitura em celular e desktop.</p>
+      <div class="type-example"><h3>Organize hoje. Cresça com clareza.</h3><p>Exemplo de texto: soluções práticas para melhorar a gestão e o funcionamento da sua empresa.</p></div>
+    </section>
+    <section id="wireframes">
+      <p class="section-number">06 • Organização da página inicial</p>
+      <h2>Wireframes</h2>
+      <p>Os diagramas representam a hierarquia do conteúdo. No celular, os blocos seguem uma coluna; em telas amplas, a apresentação terá duas colunas e os serviços ficarão lado a lado.</p>
+      <div class="wireframes">
+        <figure class="mobile"><h3>Visualização móvel</h3><img src="imagens/wireframe-mobile.png" alt="Wireframe da página inicial em tela pequena: cabeçalho com logo e menu, título com proposta de valor, serviços empilhados, etapas do atendimento, convite para contato e rodapé" width="300" height="790" loading="lazy"><figcaption>Menu compacto, serviços empilhados e botão de contato destacado.</figcaption></figure>
+        <figure class="desktop"><h3>Visualização desktop</h3><img src="imagens/wireframe-large.png" alt="Wireframe da página inicial em tela grande: navegação horizontal, apresentação em duas colunas, três serviços lado a lado, etapas, contato e rodapé" width="800" height="740" loading="lazy"><figcaption>Navegação horizontal, imagem de apoio e três cartões de serviços.</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer><p>ESP Consulting • Elias Silva Pinto • Brasil</p><p>Planejamento do site — WDD 231 • 2026</p></footer>
+</body>
+</html>
