@@ -34,7 +34,7 @@
   font-weight: 700;
 }
 
-#form-associacao input:not([type="submit"]),
+#form-associacao input,
 #form-associacao select,
 #form-associacao textarea {
   width: 100%;
@@ -52,7 +52,7 @@
   outline-offset: 2px;
 }
 
-#form-associacao input[type="submit"] {
+#form-associacao button[type="submit"] {
   min-height: 48px;
   padding: 0.75rem 1.25rem;
   border: none;
@@ -64,7 +64,7 @@
   cursor: pointer;
 }
 
-#form-associacao input[type="submit"]:hover {
+#form-associacao button[type="submit"]:hover {
   background-color: var(--primaria-escura);
 }
 
