@@ -97,7 +97,7 @@
   background-color: #ffffff;
   border: 1px solid var(--borda);
   border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 6px #0000000f;
 }
 
 .cartao h2 {
@@ -163,7 +163,7 @@ dialog {
 }
 
 dialog::backdrop {
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: #00000099;
 }
 
 dialog h2 {
@@ -200,7 +200,9 @@ dialog button {
   cursor: pointer;
 }
 
-/* ===== Telas médias (641px a 1024px) ===== */
+/* ===== Telas médias (641px a 1024px) =====
+   Layout 2: grade de 2 colunas com o primeiro e o último cartão em
+   destaque, ocupando a largura toda em formato horizontal. */
 @media (min-width: 641px) {
   .dados-cidade {
     grid-template-columns: repeat(4, 1fr);
@@ -209,10 +211,28 @@ dialog button {
   .galeria {
     grid-template-columns: repeat(2, 1fr);
     grid-template-areas:
-      "c1 c2"
-      "c3 c4"
-      "c5 c6"
-      "c7 c8";
+      "c1 c1"
+      "c2 c3"
+      "c4 c5"
+      "c6 c7"
+      "c8 c8";
+  }
+
+  /* Cartões em destaque: foto à esquerda, texto à direita */
+  .cartao-1,
+  .cartao-8 {
+    grid-template-columns: minmax(0, 300px) 1fr;
+    grid-template-areas:
+      "foto titulo"
+      "foto endereco"
+      "foto descricao"
+      "foto botao";
+    column-gap: 1.25rem;
+  }
+
+  .cartao-1 figure,
+  .cartao-8 figure {
+    align-self: start;
   }
 
   /* Efeito ao passar o mouse (somente telas maiores) */
@@ -226,33 +246,35 @@ dialog button {
   }
 }
 
-/* ===== Telas grandes (1025px e acima) ===== */
+/* ===== Telas grandes (1025px e acima) =====
+   Layout 3: mosaico de 4 colunas. A Lagoa abre a galeria em destaque,
+   seguida de uma faixa de 4 cartões verticais, e o último cartão
+   fecha a página como uma faixa horizontal com o título acima. */
 @media (min-width: 1025px) {
-  /* Destaque para a Lagoa: cartão horizontal ocupando duas colunas */
   .galeria {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     grid-template-areas:
-      "c1 c1 c2"
-      "c3 c4 c5"
-      "c6 c7 c8";
-  }
-
-  .cartao-1 {
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-      "foto titulo"
-      "foto endereco"
-      "foto descricao"
-      "foto botao";
-    column-gap: 1.25rem;
-  }
-
-  .cartao-1 figure {
-    align-self: start;
+      "c1 c1 c2 c3"
+      "c4 c5 c6 c7"
+      "c8 c8 c8 c8";
   }
 
   .cartao-1 h2 {
     font-size: 1.5rem;
+  }
+
+  .cartao-8 {
+    grid-template-columns: minmax(0, 300px) 1fr auto;
+    grid-template-areas:
+      "titulo titulo titulo"
+      "foto endereco endereco"
+      "foto descricao botao";
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+
+  .cartao-8 button {
+    align-self: end;
   }
 }
 
