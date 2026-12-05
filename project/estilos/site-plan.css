@@ -1,7 +1,7 @@
- :root { --navy: #17324d; --teal: #14665f; --light: #f3f6f8; --white: #fff; --ink: #243746; }
+ :root { --navy: #14181f; --teal: #4a6b00; --lima: #c6f432; --light: #f5f3ee; --white: #fff; --ink: #2b303a; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--light); color: var(--ink); font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.6; }
+body { margin: 0; background: var(--light); color: var(--ink); font-family: "Inter", Arial, sans-serif; font-size: 17px; line-height: 1.6; }
 header { background: var(--navy); color: var(--white); padding: 2.5rem max(1rem, calc((100% - 1100px) / 2)); }
 .brand { display: inline-flex; gap: .75rem; align-items: center; color: white; text-decoration: none; font-weight: 700; }
 .monogram { display: inline-flex; align-items: center; justify-content: center; width: 68px; height: 54px; background: var(--teal); border: 1px solid white; border-radius: 8px; letter-spacing: .07em; }
@@ -24,7 +24,7 @@ th, td { text-align: left; padding: .8rem; border-bottom: 1px solid #c3cfd5; }
 thead { background: var(--navy); color: white; }
 td:nth-child(2) { white-space: nowrap; }
 .swatch { display: inline-block; width: 20px; height: 20px; vertical-align: middle; margin-right: .5rem; border: 1px solid #687c87; }
-.navy { background: var(--navy); }.teal { background: var(--teal); }.light { background: var(--light); }.white { background: white; }.ink { background: var(--ink); }
+.grafite { background: var(--navy); }.lima { background: var(--lima); }.oliva { background: var(--teal); }.papel { background: var(--light); }.branco { background: white; }.texto { background: var(--ink); }
 .button { display: inline-block; background: var(--teal); color: white; border-radius: 6px; padding: .8rem 1rem; margin-top: 1.25rem; font-weight: 700; text-decoration: none; }
 .type-example { background: var(--light); border-left: 4px solid var(--teal); padding: 1rem; }
 .wireframes { display: grid; gap: 2rem; }
@@ -37,3 +37,7 @@ footer p { margin: .25rem; }
 :focus-visible { outline: 3px solid #a64c12; outline-offset: 4px; }
 @media (min-width: 850px) { .wireframes { grid-template-columns: 280px minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+h1, h2, h3, nav a, .brand, .button, .section-number { font-family: "Space Grotesk", Arial, sans-serif; }
+header { border-bottom: 6px solid var(--lima); }
+.monogram { background: var(--lima); color: var(--navy); border-color: var(--lima); }
+.eyebrow { color: var(--lima); }

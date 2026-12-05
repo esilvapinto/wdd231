@@ -1,0 +1,164 @@
+{
+  "solucoes": [
+    {
+      "id": 1,
+      "titulo": "Diagnóstico da cadeia de suprimentos",
+      "area": "Supply Chain",
+      "problema": "Compras, estoque e entregas funcionam separados e ninguém tem a visão do todo.",
+      "resultado": "Mapa da cadeia com gargalos identificados e lista de prioridades.",
+      "prazo": 2,
+      "formato": "Híbrido",
+      "entregas": ["Entrevistas com as áreas envolvidas", "Mapa do fluxo atual", "Relatório com prioridades de melhoria"]
+    },
+    {
+      "id": 2,
+      "titulo": "Gestão de fornecedores e negociação",
+      "area": "Supply Chain",
+      "problema": "Custos de compra altos e dependência de poucos fornecedores.",
+      "resultado": "Base de fornecedores avaliada e roteiro de negociação por categoria.",
+      "prazo": 4,
+      "formato": "Online",
+      "entregas": ["Classificação de fornecedores por importância", "Critérios de avaliação", "Plano de negociação por categoria"]
+    },
+    {
+      "id": 3,
+      "titulo": "Política de estoques e reposição",
+      "area": "Supply Chain",
+      "problema": "Falta de produtos em alguns itens e dinheiro parado em outros.",
+      "resultado": "Regras de estoque mínimo, máximo e ponto de pedido por item.",
+      "prazo": 4,
+      "formato": "Híbrido",
+      "entregas": ["Curva ABC dos itens", "Parâmetros de reposição", "Rotina de revisão mensal"]
+    },
+    {
+      "id": 4,
+      "titulo": "Planejamento de demanda e operações",
+      "area": "Supply Chain",
+      "problema": "Compras e produção acontecem sem previsão de vendas.",
+      "resultado": "Reunião mensal que alinha vendas, compras e operação.",
+      "prazo": 6,
+      "formato": "Híbrido",
+      "entregas": ["Modelo simples de previsão", "Calendário de reuniões", "Painel de acompanhamento"]
+    },
+    {
+      "id": 5,
+      "titulo": "Logística de distribuição e entregas",
+      "area": "Supply Chain",
+      "problema": "Entregas atrasadas e custo de frete acima do esperado.",
+      "resultado": "Rotas e modais revisados, com indicadores de prazo e custo.",
+      "prazo": 4,
+      "formato": "Presencial",
+      "entregas": ["Análise das entregas atuais", "Comparativo de transportadoras", "Indicadores de nível de serviço"]
+    },
+    {
+      "id": 6,
+      "titulo": "Indicadores de suprimentos",
+      "area": "Supply Chain",
+      "problema": "Decisões de compra tomadas sem números confiáveis.",
+      "resultado": "Conjunto enxuto de indicadores com metas e responsáveis.",
+      "prazo": 3,
+      "formato": "Online",
+      "entregas": ["Definição dos indicadores", "Planilha ou painel de controle", "Rotina de análise semanal"]
+    },
+    {
+      "id": 7,
+      "titulo": "Mapeamento de oportunidades de IA",
+      "area": "Inteligência Artificial",
+      "problema": "A empresa quer usar IA, mas não sabe por onde começar.",
+      "resultado": "Lista de tarefas onde a IA traz ganho real, ordenada por esforço e impacto.",
+      "prazo": 2,
+      "formato": "Online",
+      "entregas": ["Levantamento de tarefas repetitivas", "Matriz de esforço e impacto", "Plano de testes iniciais"]
+    },
+    {
+      "id": 8,
+      "titulo": "Assistente de IA para atendimento",
+      "area": "Inteligência Artificial",
+      "problema": "A equipe gasta horas respondendo às mesmas perguntas de clientes.",
+      "resultado": "Assistente configurado com as informações da empresa e revisão humana.",
+      "prazo": 4,
+      "formato": "Online",
+      "entregas": ["Base de perguntas frequentes", "Configuração do assistente", "Regras de revisão e encaminhamento"]
+    },
+    {
+      "id": 9,
+      "titulo": "Automação de relatórios com IA",
+      "area": "Inteligência Artificial",
+      "problema": "Relatórios semanais montados à mão em várias planilhas.",
+      "resultado": "Relatórios gerados com apoio de IA a partir dos dados existentes.",
+      "prazo": 3,
+      "formato": "Online",
+      "entregas": ["Padronização das fontes de dados", "Modelos de relatório", "Instruções de uso para a equipe"]
+    },
+    {
+      "id": 10,
+      "titulo": "Previsão de demanda com apoio de IA",
+      "area": "Inteligência Artificial",
+      "problema": "O histórico de vendas existe, mas não é usado para planejar.",
+      "resultado": "Previsões revisadas pela equipe, usadas nas compras do mês.",
+      "prazo": 6,
+      "formato": "Híbrido",
+      "entregas": ["Organização do histórico de vendas", "Modelo de previsão testado", "Comparação entre previsto e realizado"]
+    },
+    {
+      "id": 11,
+      "titulo": "Capacitação da equipe em IA generativa",
+      "area": "Inteligência Artificial",
+      "problema": "Funcionários usam ferramentas de IA sem orientação e sem cuidado com dados.",
+      "resultado": "Equipe treinada para usar IA com produtividade e segurança.",
+      "prazo": 2,
+      "formato": "Presencial",
+      "entregas": ["Oficina prática", "Guia de boas práticas", "Política simples de uso de dados"]
+    },
+    {
+      "id": 12,
+      "titulo": "Mapeamento e padronização de processos",
+      "area": "Gestão Empresarial",
+      "problema": "Cada pessoa faz a mesma tarefa de um jeito diferente.",
+      "resultado": "Processos principais desenhados e procedimentos padrão publicados.",
+      "prazo": 4,
+      "formato": "Presencial",
+      "entregas": ["Fluxogramas dos processos", "Procedimentos operacionais", "Treinamento das equipes"]
+    },
+    {
+      "id": 13,
+      "titulo": "Planejamento estratégico para pequenas empresas",
+      "area": "Gestão Empresarial",
+      "problema": "Muitas ideias ao mesmo tempo e nenhuma prioridade clara.",
+      "resultado": "Objetivos do ano definidos, com metas e plano de ação.",
+      "prazo": 3,
+      "formato": "Híbrido",
+      "entregas": ["Análise do cenário atual", "Objetivos e metas", "Plano de ação com responsáveis"]
+    },
+    {
+      "id": 14,
+      "titulo": "Gestão de custos e formação de preço",
+      "area": "Gestão Empresarial",
+      "problema": "A empresa vende bem, mas não sabe quanto ganha em cada produto.",
+      "resultado": "Custos organizados e margem conhecida por produto ou serviço.",
+      "prazo": 3,
+      "formato": "Online",
+      "entregas": ["Levantamento de custos fixos e variáveis", "Planilha de formação de preço", "Análise de margem"]
+    },
+    {
+      "id": 15,
+      "titulo": "Rotina de gestão e reuniões de resultado",
+      "area": "Gestão Empresarial",
+      "problema": "As metas existem, mas ninguém acompanha durante o mês.",
+      "resultado": "Rotina de reuniões curtas com indicadores e decisões registradas.",
+      "prazo": 4,
+      "formato": "Híbrido",
+      "entregas": ["Calendário de reuniões", "Pauta padrão", "Quadro de acompanhamento de ações"]
+    },
+    {
+      "id": 16,
+      "titulo": "Estruturação da área de compras",
+      "area": "Gestão Empresarial",
+      "problema": "Compras feitas sem processo, sem cotação e sem aprovação.",
+      "resultado": "Fluxo de compras com alçadas, cotações e registro de pedidos.",
+      "prazo": 5,
+      "formato": "Híbrido",
+      "entregas": ["Fluxo de solicitação e aprovação", "Modelo de cotação", "Indicadores da área de compras"]
+    }
+  ]
+}

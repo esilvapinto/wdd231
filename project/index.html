@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP Consulting | Supply Chain e Inteligência Artificial para empresas</title>
+  <meta name="description" content="Consultoria em Supply Chain, Inteligência Artificial e gestão para pequenas e médias empresas: diagnóstico, plano de ação e acompanhamento.">
+  <meta name="author" content="Elias Silva Pinto">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ESP Consulting">
+  <meta property="og:title" content="ESP Consulting | Supply Chain e IA para empresas">
+  <meta property="og:description" content="Consultoria em Supply Chain, Inteligência Artificial e gestão para pequenas e médias empresas: diagnóstico, plano de ação e acompanhamento.">
+  <meta property="og:url" content="https://esilvapinto.github.io/wdd231/project/index.html">
+  <meta property="og:image" content="https://esilvapinto.github.io/wdd231/project/imagens/og-esp-consulting.jpg">
+  <meta property="og:image:alt" content="Logotipo ESP Consulting com o texto Supply Chain e Inteligência Artificial">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/site.css">
+  <script type="module" src="scripts/inicio.js"></script>
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo-esp.svg" alt="" width="64" height="48">
+        <span>ESP Consulting</span>
+      </a>
+      <button id="botao-menu" class="botao-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navegacao" aria-label="Navegação principal">
+        <ul id="menu" class="menu">
+          <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="destaque">
+      <div class="container destaque-conteudo">
+        <div>
+          <p class="sobretitulo">Consultoria para pequenas e médias empresas</p>
+          <h1>Supply Chain inteligente. <span>Decisões melhores.</span></h1>
+          <p class="destaque-texto">Integramos compras, fornecedores, estoques e entregas e aplicamos Inteligência Artificial onde ela traz ganho real para a sua operação.</p>
+          <div class="acoes">
+            <a class="botao" href="servicos.html">Ver soluções</a>
+            <a class="botao botao-claro" href="contato.html">Fale com o consultor</a>
+          </div>
+        </div>
+        <img class="destaque-imagem" src="imagens/cadeia-suprimentos.svg" alt="Diagrama de uma cadeia de suprimentos ligando compras, estoque, entregas e clientes em torno da ESP" width="560" height="400" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="container secao">
+      <h2>Áreas de atuação</h2>
+      <div class="grade">
+        <article class="cartao">
+          <img src="imagens/icone-supply.svg" alt="" width="64" height="64" loading="lazy">
+          <h3>Supply Chain</h3>
+          <p>Fornecedores, estoques, demanda e distribuição trabalhando de forma integrada.</p>
+          <p class="total" data-area="Supply Chain">Carregando soluções...</p>
+          <a href="servicos.html?area=Supply%20Chain">Ver soluções de Supply Chain</a>
+        </article>
+        <article class="cartao">
+          <img src="imagens/icone-ia.svg" alt="" width="64" height="64" loading="lazy">
+          <h3>Inteligência Artificial</h3>
+          <p>Automação de tarefas repetitivas e apoio à decisão, sempre com revisão humana.</p>
+          <p class="total" data-area="Inteligência Artificial">Carregando soluções...</p>
+          <a href="servicos.html?area=Intelig%C3%AAncia%20Artificial">Ver soluções de Inteligência Artificial</a>
+        </article>
+        <article class="cartao">
+          <img src="imagens/icone-gestao.svg" alt="" width="64" height="64" loading="lazy">
+          <h3>Gestão Empresarial</h3>
+          <p>Prioridades claras, processos padronizados e acompanhamento de resultados.</p>
+          <p class="total" data-area="Gestão Empresarial">Carregando soluções...</p>
+          <a href="servicos.html?area=Gest%C3%A3o%20Empresarial">Ver soluções de Gestão Empresarial</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faixa">
+      <div class="container secao">
+        <h2>Como funciona o atendimento</h2>
+        <ol class="etapas">
+          <li>
+            <h3>Diagnóstico</h3>
+            <p>Conversa inicial e levantamento de como a empresa funciona hoje, com os principais gargalos.</p>
+          </li>
+          <li>
+            <h3>Plano de ação</h3>
+            <p>Prioridades definidas por impacto e esforço, com responsáveis e prazos.</p>
+          </li>
+          <li>
+            <h3>Acompanhamento</h3>
+            <p>Reuniões periódicas para medir resultados e ajustar o que for preciso.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="container secao consultor">
+      <h2>Quem conduz o trabalho</h2>
+      <p><strong>Elias Silva Pinto</strong>, fundador da ESP Consulting, atuou como gestor em suprimentos, operações e projetos em empresas de indústria, varejo, energia, mineração, locação de equipamentos e no serviço público.</p>
+      <p>Hoje une essa experiência prática ao estudo de desenvolvimento de software e Inteligência Artificial para ajudar empresas a organizar processos e tomar decisões com base em dados.</p>
+    </section>
+
+    <section class="container secao chamada">
+      <h2>Vamos conversar?</h2>
+      <p>Conte qual é o desafio da sua empresa e receba um retorno sobre o primeiro passo.</p>
+      <a class="botao" href="contato.html">Solicitar contato</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p class="rodape-marca">ESP Consulting</p>
+        <p>Consultoria em Supply Chain, Inteligência Artificial e Gestão Empresarial<br>Sombrio – SC, Brasil</p>
+      </div>
+      <ul class="rodape-links">
+        <li><a href="https://www.linkedin.com/in/epinto-executivo">LinkedIn</a></li>
+        <li><a href="#">Vídeo de demonstração</a></li>
+        <li><a href="atribuicoes.html">Atribuições</a></li>
+        <li><a href="site-plan.html">Planejamento do site</a></li>
+      </ul>
+      <p class="rodape-copia">&copy; <span id="ano-atual">2026</span> Elias Silva Pinto &bull; WDD 231 &bull; BYU-Pathway</p>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitação recebida | ESP Consulting</title>
+  <meta name="description" content="Confirmação dos dados enviados pelo formulário de contato da ESP Consulting.">
+  <meta name="author" content="Elias Silva Pinto">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ESP Consulting">
+  <meta property="og:title" content="Solicitação recebida | ESP Consulting">
+  <meta property="og:description" content="Confirmação dos dados enviados pelo formulário de contato da ESP Consulting.">
+  <meta property="og:url" content="https://esilvapinto.github.io/wdd231/project/obrigado.html">
+  <meta property="og:image" content="https://esilvapinto.github.io/wdd231/project/imagens/og-esp-consulting.jpg">
+  <meta property="og:image:alt" content="Logotipo ESP Consulting com o texto Supply Chain e Inteligência Artificial">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/site.css">
+  <script type="module" src="scripts/obrigado.js"></script>
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo-esp.svg" alt="" width="64" height="48">
+        <span>ESP Consulting</span>
+      </a>
+      <button id="botao-menu" class="botao-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navegacao" aria-label="Navegação principal">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container secao">
+    <h1>Solicitação recebida</h1>
+    <p class="introducao">Obrigado pelo contato! Confira abaixo os dados enviados.</p>
+    <dl id="dados-enviados" class="dados-enviados"></dl>
+    <p id="total-solicitacoes"></p>
+    <p class="aviso">Este site é um projeto acadêmico: os dados ficam apenas nesta página e não são enviados a ninguém.</p>
+    <a class="botao" href="servicos.html">Voltar às soluções</a>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <p class="rodape-marca">ESP Consulting</p>
+        <p>Consultoria em Supply Chain, Inteligência Artificial e Gestão Empresarial<br>Sombrio – SC, Brasil</p>
+      </div>
+      <ul class="rodape-links">
+        <li><a href="https://www.linkedin.com/in/epinto-executivo">LinkedIn</a></li>
+        <li><a href="#">Vídeo de demonstração</a></li>
+        <li><a href="atribuicoes.html">Atribuições</a></li>
+        <li><a href="site-plan.html">Planejamento do site</a></li>
+      </ul>
+      <p class="rodape-copia">&copy; <span id="ano-atual">2026</span> Elias Silva Pinto &bull; WDD 231 &bull; BYU-Pathway</p>
+    </div>
+  </footer>
+</body>
+
+</html>
