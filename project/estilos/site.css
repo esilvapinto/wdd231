@@ -1,4 +1,4 @@
-/* ESP Consulting — estilos do site (mobile primeiro) */
+/* ESP Consulting — estilos base (telas pequenas, mobile primeiro) */
 :root {
   --grafite: #14181f;
   --grafite-claro: #1f252f;
@@ -329,6 +329,7 @@ a {
 /* Etapas */
 .faixa {
   background-color: var(--grafite);
+  color: var(--papel);
 }
 
 .faixa h2 {
@@ -545,68 +546,4 @@ textarea {
 
 .rodape-copia {
   font-size: 0.9rem;
-}
-
-/* Telas médias */
-@media (min-width: 640px) {
-  .grade {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .resumo {
-    width: auto;
-  }
-}
-
-/* Telas grandes */
-@media (min-width: 900px) {
-  .botao-menu {
-    display: none;
-  }
-
-  .navegacao {
-    width: auto;
-  }
-
-  .menu {
-    display: flex;
-    gap: 0.5rem;
-    margin: 0;
-  }
-
-  .menu a {
-    padding: 0.5rem 0.9rem;
-    border-top: none;
-  }
-
-  .menu .ativo {
-    box-shadow: inset 0 -3px 0 var(--lima);
-    padding-left: 0.9rem;
-  }
-
-  .destaque-conteudo {
-    grid-template-columns: 1.1fr 1fr;
-    align-items: center;
-    padding-block: 4rem;
-  }
-
-  .grade {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .etapas {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .contato {
-    grid-template-columns: 2fr 1fr;
-  }
-
-  .rodape-conteudo {
-    grid-template-columns: 2fr 1fr;
-  }
-
-  .rodape-copia {
-    grid-column: 1 / -1;
-  }
 }
